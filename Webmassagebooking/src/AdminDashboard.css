@@ -1,0 +1,135 @@
+.admin-page {
+  min-height: 100vh;
+  background-color: var(--lr-bg);
+  padding-top: 100px;
+}
+
+.admin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+.admin-header {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+.admin-header h2 {
+  font-family: 'Prata', serif;
+  color: var(--lr-text-dark);
+  margin: 0 0 5px 0;
+}
+
+.admin-header p {
+  color: var(--lr-text-light);
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.admin-content {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--lr-border);
+}
+
+.admin-table th {
+  font-family: 'Sarabun', sans-serif;
+  color: var(--lr-text-dark);
+  font-weight: 600;
+  background-color: #fafafa;
+  white-space: nowrap;
+}
+
+.admin-table td {
+  color: var(--lr-text-light);
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+.view-slip-link {
+  color: var(--lr-primary);
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: nowrap;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+
+.action-btn:hover {
+  opacity: 0.8;
+}
+
+.btn-complete {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-cancel {
+  background-color: #dc3545;
+  color: white;
+}
+
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-waiting {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status-completed {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status-cancelled {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 50px 0;
+  color: var(--lr-text-light);
+}

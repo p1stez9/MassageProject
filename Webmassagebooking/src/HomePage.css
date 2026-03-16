@@ -1,0 +1,381 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap');
+
+:root {
+  --lr-primary: #C5B596; /* Indian Khaki */
+  --lr-bg: #F6F6F6; /* Wild Sand */
+  --lr-white: #FFFFFF;
+  --lr-text-dark: #333333;
+  --lr-text-light: #666666;
+  --lr-border: #E5E5E5;
+  
+  --font-main: 'Prompt', sans-serif;
+}
+
+body {
+  background-color: var(--lr-bg);
+  color: var(--lr-text-dark);
+  font-family: var(--font-main);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  overscroll-behavior-y: none;
+}
+
+.lets-relax-home {
+  width: 100%;
+}
+
+.lr-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: var(--lr-white);
+  border-bottom: 1px solid var(--lr-border);
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center; /* Center the wrapper */
+}
+
+.nav-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 100%; /* Allow full width */
+  padding: 15px 30px; /* Minimal padding */
+}
+
+.lr-nav.nav-scrolled .nav-wrapper {
+  padding: 10px 30px;
+}
+
+.nav-logo {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-brand {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--lr-text-dark);
+  line-height: 1;
+}
+
+.logo-sub {
+  font-size: 0.8rem;
+  color: var(--lr-primary);
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--lr-text-dark);
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--lr-primary);
+}
+
+.book-btn {
+  background-color: var(--lr-primary);
+  color: var(--lr-white);
+  padding: 10px 20px;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.book-btn:hover {
+  background-color: #B09F80;
+}
+
+.lr-hero {
+  position: relative;
+  height: 600px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #000;
+  overflow: hidden;
+}
+
+.lr-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.lr-hero-bg::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 40%;
+  background: linear-gradient(to bottom, transparent, var(--lr-white));
+  pointer-events: none;
+}
+
+.lr-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lr-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: var(--lr-white);
+  max-width: 800px;
+  padding: 0 20px;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.lr-hero-content h5 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.lr-hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 600;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+.lr-btn {
+  background-color: var(--lr-primary);
+  color: var(--lr-white);
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-radius: 8px;
+}
+
+.lr-btn:hover {
+  background-color: #B09F80;
+}
+
+/* Sections generic */
+.lr-section {
+  padding: 80px 5%;
+}
+
+.lr-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Intro Section */
+.intro-section {
+  background-color: var(--lr-white);
+  text-align: center;
+}
+
+.intro-text h2 {
+  font-size: 2.2rem;
+  color: var(--lr-text-dark);
+  margin-bottom: 20px;
+}
+
+.divider {
+  height: 3px;
+  width: 60px;
+  background-color: var(--lr-primary);
+  margin: 0 auto 30px;
+}
+
+.intro-text p {
+  color: var(--lr-text-light);
+  line-height: 1.8;
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Therapists Grid */
+.therapists-section {
+  background-color: var(--lr-bg);
+  overflow: hidden; /* Prevent horizontal scroll on body */
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  font-size: 2rem;
+  color: var(--lr-text-dark);
+  margin-bottom: 10px;
+}
+
+.section-header p {
+  color: var(--lr-text-light);
+}
+
+.therapist-carousel-lr {
+  display: flex;
+  overflow-x: auto;
+  gap: 30px;
+  padding-bottom: 30px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  margin: 0 -5%; /* visual bleed */
+  padding: 0 5% 30px; /* visual bleed padding */
+}
+
+.therapist-carousel-lr::-webkit-scrollbar {
+  height: 6px;
+}
+
+.therapist-carousel-lr::-webkit-scrollbar-track {
+  background: #EEE;
+  border-radius: 3px;
+}
+
+.therapist-carousel-lr::-webkit-scrollbar-thumb {
+  background: var(--lr-primary);
+  border-radius: 3px;
+}
+
+.lr-card {
+  min-width: 280px;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  background: var(--lr-white);
+  border-radius: 4px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.lr-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-image {
+  height: 250px;
+  width: 100%;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.card-content h3 {
+  font-size: 1.3rem;
+  color: var(--lr-text-dark);
+  margin-bottom: 5px;
+}
+
+.card-content .role {
+  color: var(--lr-primary);
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.divider-sm {
+  height: 1px;
+  width: 30px;
+  background-color: var(--lr-border);
+  margin: 0 auto 15px;
+}
+
+.card-content .exp {
+  font-size: 0.9rem;
+  color: #999;
+}
+
+/* Footer */
+.lr-footer {
+  background-color: #333;
+  color: #fff;
+  padding: 60px 5% 30px;
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: var(--lr-primary);
+}
+
+.footer-address {
+  color: #999;
+  margin-bottom: 30px;
+  font-size: 0.95rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: var(--lr-primary);
+}
+
+.copyright {
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Removed complicated Fade In animations to prevent glitches */
+.fade-in {
+  /* No op */
+}
+
+@media (max-width: 768px) {
+  .lr-hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .nav-links {
+    display: none;
+  }
+}
